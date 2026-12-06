@@ -147,6 +147,10 @@ node tests/browser/screenshots.cjs                        # recapture docs/image
   latest weigh-in must not invent a forecast. Ahead/behind uses a separate original baseline.
 - Adding, replacing, deleting, importing and loading weigh-ins must recalculate the
   plan and visible log together. Pre-plan/future entries stay in history only.
+- The `windows` CI job stays on GitHub-hosted `windows-latest`. Its release self-test and
+  end-to-end update test need a visible WebView2 window, and the self-hosted runners
+  (SERVER2025, BUILDVM01) run as services with no desktop, so the window reports
+  `visible=false` there. Don't route it through the shared runner picker.
 - Screenshots use fictional data only and must be recaptured in the same pull
   request as a visible UI change.
 

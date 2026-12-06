@@ -55,7 +55,7 @@ class RepositoryLayoutTests(unittest.TestCase):
             self.assertTrue((ROOT / path).is_file(), path)
 
     def test_readme_icon_matches_app_icon(self):
-        self.assertEqual((ROOT / 'docs/images/icon.png').read_bytes(), (ROOT / 'assets/icon.png').read_bytes(),
+        self.assertEqual((ROOT / 'docs/images/logo.png').read_bytes(), (ROOT / 'assets/icon.png').read_bytes(),
                          'run node scripts/render_icon.cjs after changing the icon')
 
     def test_claude_imports_agents(self):

@@ -64,9 +64,10 @@ Read [`AGENTS.md`](AGENTS.md) first. This file records the current state for the
 
 - README follows the shared standard; `scripts/test_release_metadata.py` checks its
   heading anchors, quick links, image paths and that downloads link `releases/latest`.
-- `docs/images/icon.png` must equal `assets/icon.png` (checked); regenerate both with
+- `docs/images/logo.png` must equal `assets/icon.png` (checked); regenerate both with
   `node scripts/render_icon.cjs`. Recapture screenshots with `node tests/browser/screenshots.cjs`.
 - No documentation exceptions to the shared standard.
+- Dec 6 2026: README moved to the shared showcase layout; the README icon was renamed `docs/images/icon.png` -> `docs/images/logo.png` (standard name). No dark-theme screenshot yet (exception).
 
 ## Branches
 

@@ -58,16 +58,28 @@ The numbers are estimates (Mifflin–St Jeor and about 3,500 kcal per pound), no
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Track weigh-ins against your plan, and point at the chart for any date</b><br><img src="docs/images/weigh-ins.png" alt="Weigh-ins view with nine entries plotted against the planned weight line"></td>
-    <td width="50%" align="center"><b>Plan a weight gain, with daily macros</b><br><img src="docs/images/gain-and-macros.png" alt="A plan to gain 15 lb with a daily surplus, weight chart, BMI scale and protein, fat and carb targets"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Updates show what's new and wait for you</b><br><img src="docs/images/update-banner.png" alt="Update banner offering WeightMaxxer 1.3.0 with What's new bullets and Download and Later buttons"></td>
-    <td></td>
-  </tr>
-</table>
+Expand a screenshot to view it here without leaving the README.
+
+<details>
+<summary>Track weigh-ins against your plan, and point at the chart for any date</summary>
+
+<img src="docs/images/weigh-ins.png" alt="Weigh-ins view with nine entries plotted against the planned weight line">
+
+</details>
+
+<details>
+<summary>Plan a weight gain, with daily macros</summary>
+
+<img src="docs/images/gain-and-macros.png" alt="A plan to gain 15 lb with a daily surplus, weight chart, BMI scale and protein, fat and carb targets">
+
+</details>
+
+<details>
+<summary>Updates show what's new and wait for you</summary>
+
+<img src="docs/images/update-banner.png" alt="Update banner offering WeightMaxxer 1.3.0 with What's new bullets and Download and Later buttons">
+
+</details>
 
 ## Download
 

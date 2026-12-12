@@ -1,5 +1,11 @@
 # WeightMaxxer: guide for contributors and AI tools
 
+## Standing release rules
+
+Follow the [shared release standard](https://github.com/TechSavageWorks/.github/blob/main/docs/CROSS_AGENT_HANDOFF.md#standing-release-rules) for every release. Where this app ships on Windows, build, validate, sign as required, publish, and verify its Windows release before starting the related README, tour, screenshots, or demo. Required release metadata stays in the release path. For apps without a Windows deliverable, ship the primary deliverable first.
+
+Reduce runner wait, reuse only matching verified results, cache pinned dependencies and compiler outputs where safe, and run independent work in parallel. Aim for 5–8 minutes from release start to verified publication where feasible, without skipping required tests, signing, or platform checks.
+
 Read this file first, then `DEVELOPMENT_HANDOFF.md` and the shared standard in
 [`docs/REPOSITORY_STANDARDS.md`](docs/REPOSITORY_STANDARDS.md). `CLAUDE.md` imports
 this file; keep project rules here, not in per-tool files.
